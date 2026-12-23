@@ -24,16 +24,18 @@ double calculate(double first, char op, double second)
             result = divide(first, second);
             break;
         // remainder 
-        case '%': 
-            if (second == 0) 
-            {
-                printf("Modulo by 0 error");
-                return 0;
-            }
+        case '%':
+        {
             int whole_first = first;
             int whole_second = second;
+            if (whole_second == 0)
+            {
+                printf("Modulo by 0 error\n");
+                return 0;
+            }
             result = whole_first % whole_second;
             break;
+        }
         // fall back
         default:
             printf("Unknown operator\n");

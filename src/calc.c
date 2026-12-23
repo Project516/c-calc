@@ -23,7 +23,7 @@ double divide (double a, double b)
 {
     if (b == 0) 
     {
-        printf("Divide by 0 error");
+        printf("Divide by 0 error\n");
         return 0;
     }
     return a / b;
